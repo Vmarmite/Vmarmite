@@ -22,7 +22,6 @@ const victor = {
   languages: ["Français", "English"],
   focus: "Backend Architecture & Web Security",
   currentlyExploring: ["Quantum Computing", "Functional Programming", "Multi-Agent Systems"],
-  funFact: "I debug auth vulnerabilities like a detective solves cold cases 🔍"
 };
 ```
 
